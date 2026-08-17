@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vodka-casino777.buzz/sitemap.xml
